@@ -310,11 +310,11 @@ const footprintData = {
       ],
       media: [
         {
-          img: "assets/th-slide-44.png",
+          img: "th-slide-44.png",
           caption: "Báo cáo Thái Lan (Slide 44): Online chiếm ~34% thị phần ngành hàng năm 2025"
         },
         {
-          img: "assets/th-slide-48.png",
+          img: "th-slide-48.png",
           caption: "Báo cáo Thái Lan (Slide 48): Ma trận Khí hậu → Pain Point → Thiết kế sản phẩm"
         }
       ]
@@ -335,11 +335,11 @@ const footprintData = {
       ],
       media: [
         {
-          img: "assets/th-slide-44.png",
+          img: "th-slide-44.png",
           caption: "Thailand Report (Slide 44): Online stores represent ~34% market share (2025)"
         },
         {
-          img: "assets/th-slide-48.png",
+          img: "th-slide-48.png",
           caption: "Thailand Report (Slide 48): Climate Trigger → Pain Point → Product Response"
         }
       ]
@@ -362,11 +362,11 @@ const footprintData = {
       ],
       media: [
         {
-          img: "assets/ph-tiktokshop-team.jpg",
+          img: "ph-tiktokshop-team.jpg",
           caption: "Làm việc & kết nối cùng đội ngũ TikTok Shop in the Philippines"
         },
         {
-          img: "assets/ph-agency-meeting.jpg",
+          img: "ph-agency-meeting.jpg",
           caption: "Buổi làm việc cùng đối tác A***ind (đã ẩn logo màn hình theo yêu cầu bảo mật)"
         }
       ]
@@ -387,11 +387,11 @@ const footprintData = {
       ],
       media: [
         {
-          img: "assets/ph-tiktokshop-team.jpg",
+          img: "ph-tiktokshop-team.jpg",
           caption: "Connecting with the TikTok Shop in the Philippines team"
         },
         {
-          img: "assets/ph-agency-meeting.jpg",
+          img: "ph-agency-meeting.jpg",
           caption: "Working session with partner A***ind (screen logo masked for privacy)"
         }
       ]
@@ -414,11 +414,11 @@ const footprintData = {
       ],
       media: [
         {
-          img: "assets/ph-partner-lunch.jpg",
+          img: "ph-partner-lunch.jpg",
           caption: "Kết nối đối tác MCN/Agency xuyên biên giới từ Việt Nam sang SEA"
         },
         {
-          img: "assets/ph-manila-moa.jpg",
+          img: "ph-manila-moa.jpg",
           caption: "Hành trình mở rộng mạng lưới đối tác khu vực Đông Nam Á"
         }
       ]
@@ -439,11 +439,11 @@ const footprintData = {
       ],
       media: [
         {
-          img: "assets/ph-partner-lunch.jpg",
+          img: "ph-partner-lunch.jpg",
           caption: "Cross-border MCN & agency relationship building across SEA"
         },
         {
-          img: "assets/ph-manila-moa.jpg",
+          img: "ph-manila-moa.jpg",
           caption: "On-ground Southeast Asia expansion journey"
         }
       ]
